@@ -1,0 +1,18 @@
+{
+  "name": "سكينة — مواقيت الصلاة والأذكار",
+  "short_name": "سكينة",
+  "description": "مواقيت الصلاة محسوبة على جهازك، مع عدّاد للصلاة القادمة وأذكار الصباح والمساء وبعد الصلاة. يعمل بدون إنترنت.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#08110F",
+  "theme_color": "#08110F",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
